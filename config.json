@@ -1,0 +1,4 @@
+{
+  "max-retries": 2,
+  "backoff-base": 2
+}
