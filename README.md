@@ -1,5 +1,7 @@
 # QueueCTL - A CLI-Based Background Job Queue System
 
+Link to demo https://drive.google.com/file/d/15EBPkxOku1vJHSi1qI7D3_W5oU2ngAa8/view?usp=drive_link
+
 `queuectl` is a minimal, production-grade background job queue system built with Node.js, TypeScript, and SQLite. It allows you to enqueue shell commands as jobs, process them in the background with multiple workers, and handle failures gracefully with an automatic retry mechanism and a Dead Letter Queue (DLQ).
 
 ## 1. Setup Instructions
@@ -15,8 +17,8 @@ To get `queuectl` running on your local machine, follow these steps.
 
 1.  **Clone the Repository**
     ```bash
-    git clone <your-github-repo-link>
-    cd <repository-folder>
+    git clone https://github.com/SomTheSheep/Flam_Backend_Soham
+    cd Flam_Backend_Soham
     ```
 
 2.  **Install Dependencies**
